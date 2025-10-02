@@ -1,0 +1,14 @@
+site_name: Alex's JDR
+#nav:
+#  - Home: index.md
+#  - About: about.md
+#  - MU: mu.md
+theme:
+  name: material
+  palette:
+    scheme: slate
+    primary: red
+plugins:
+  - glightbox
+markdown_extensions:
+  - attr_list
