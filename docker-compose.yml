@@ -1,0 +1,15 @@
+version: "3.7"
+services:
+  mkdocs:
+    build: .
+    image: squidfunk/mkdocs-material
+    ports:
+      - "8005:8000"
+    volumes:
+      - ./:/docs
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.mkdocs.rule=Host(`jdr.funnyclown.xyz`)"
+      - "traefik.http.routers.mkdocs.entrypoints=websecure"
+    restart: unless-stopped
+

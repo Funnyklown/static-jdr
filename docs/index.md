@@ -1,17 +1,12 @@
-# Welcome to MkDocs
+# Univers de JDR d'Alex
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+Ici vous pouvez retrouver mes univers de JDR, avec système de jeu, fiches de personnages, bestiaire...
+En gros le necessaire pour jouer
 
-## Commands
+## Univers
+// Liste des univers....
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
 
-## Project layout
+## Musiques
+// Liens vers les playlists
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.

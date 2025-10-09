@@ -1,0 +1,180 @@
+{
+  "main": {
+    "id": "392e24f5e0dc185a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f75b3369dc55bd6d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "23c34ebcc3900e7c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "A song of Ice and Fire/0-asoiaf.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "0-asoiaf"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "5a8b6dbcfd243874",
+    "type": "split",
+    "children": [
+      {
+        "id": "f5486f2fb50e7919",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "24b2e339f5f09bf6",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "4e42e45f72248b01",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "d7221c376e208daa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "0bc6ec4bbaa12f77",
+    "type": "split",
+    "children": [
+      {
+        "id": "07701f2483dc6366",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7a0be161db2da9df",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "A song of Ice and Fire/0-asoiaf.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 0-asoiaf"
+            }
+          },
+          {
+            "id": "60efd7257563ba44",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "A song of Ice and Fire/0-asoiaf.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 0-asoiaf"
+            }
+          },
+          {
+            "id": "90a4819887d17445",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4c03910dabff99cc",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "A song of Ice and Fire/0-asoiaf.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 0-asoiaf"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "23c34ebcc3900e7c",
+  "lastOpenFiles": [
+    "A song of Ice and Fire/1-system.md",
+    "A song of Ice and Fire/0-asoiaf.md",
+    "A song of Ice and Fire/2-personnages.md",
+    "A song of Ice and Fire/3-equipment.md",
+    "A song of Ice and Fire/4-bestiare.md"
+  ]
+}
